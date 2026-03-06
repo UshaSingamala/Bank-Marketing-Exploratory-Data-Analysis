@@ -1,6 +1,6 @@
-### **Exploratory Data Analysis(EDA) – Bank Marketing Analysis**
+## **Exploratory Data Analysis(EDA) – Bank Marketing Analysis**
 
-- This project performs Exploratory Data Analysis (EDA) on the Bank Marketing Dataset to understand customer behavior and identify the key factors that influence whether a customer subscribes to a term deposit.
+- This project performs Exploratory Data Analysis (EDA) on the Bank Marketing Analysis to understand customer behavior and identify the key factors that influence whether a customer subscribes to a term deposit.
 
 - The analysis focuses on discovering patterns, relationships, and insights that can help banks improve marketing campaign effectiveness and customer targeting strategies.
 
@@ -114,7 +114,7 @@ The project applies data cleaning, visualization, and statistical exploration to
 ## **Exploratory Data Analysis**
 ### **1️) Univariate Analysis**
 
-Univariate analysis was used to understand the distribution of individual variables.
+**Purpose :** Univariate analysis was used to understand the distribution of individual variables.
 
 **Visualizations used :**
 
@@ -134,7 +134,7 @@ Univariate analysis was used to understand the distribution of individual variab
 
 ### **2️) Bivariate Analysis**
 
-This analysis explores relationships between two variables.
+**Purpose :** This analysis explores relationships between two variables.
 
 **Visualizations used :**
 
@@ -162,7 +162,7 @@ This analysis explores relationships between two variables.
 
 ### **3️) Multivariate Analysis**
 
-Multivariate analysis helps identify relationships between multiple variables.
+**Purpose :** Multivariate analysis helps identify relationships between multiple variables.
 
 **Visualizations used :**
 
